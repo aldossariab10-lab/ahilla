@@ -28,16 +28,16 @@
     <p>إذا سمحت للتطبيق بالوصول لموقعك أثناء الاستخدام (لا نطلب الموقع في الخلفية)، يُستخدم داخل جوالك لحساب مواقيت الصلاة واتجاه القبلة ومواقع النجوم. ويخرج من جوالك فقط في هذي الحالات:</p>
     <ul>
       <li>الطقس: موقعك مقرّباً إلى نحو كيلومتر، إلى خدمة Open-Meteo.</li>
-      <li>المساجد والمطاعم الحلال القريبة: موقع البحث مقرّباً إلى نحو ١٠٠ متر، إلى خوادم مجتمع OpenStreetMap، عند فتحك لهذه الأقسام فقط.</li>
+      <li>المساجد والمطاعم الحلال القريبة: موقع البحث مقرّباً إلى نحو ١٠٠ متر، إلى خوادم Overpass العامة لبيانات OpenStreetMap (يشغّلها FOSSGIS في ألمانيا، وVK على maps.mail.ru، وprivate.coffee؛ يُجرَّب الثاني إذا تعطّل الأول)، عند فتحك لهذه الأقسام فقط.</li>
       <li>معلومات المصلين عن المساجد: الموقع التقريبي نفسه، إلى قاعدة iCloud العامة التابعة للتطبيق (CloudKit)، للقراءة منها فقط — نسخة أندرويد لا تكتب فيها شيئاً.</li>
-      <li>الخرائط: صور الخرائط تُحمَّل من خرائط Google، فتعرف Google المنطقة التي تعرضها الخريطة. وإذا طلبت الاتجاهات إلى مسجد يُفتح تطبيق الخرائط بموقع المسجد فقط.</li>
+      <li>الخرائط: الخريطة ترسمها مكتبة MapLibre المفتوحة، وصورها تُحمَّل من خوادم OpenFreeMap بلا حساب ولا معرّف، فتعرف هذه الخوادم المنطقة التي تعرضها الخريطة. وإذا طلبت الاتجاهات إلى مسجد يُفتح تطبيق الخرائط بموقع المسجد فقط، وإذا لم نجد مساجد قريبة وضغطت «فتح الخرائط» يُفتح تطبيق الخرائط (أو بحث خرائط Google في المتصفح) بموقع البحث.</li>
       <li>اسم مدينتك: إذا لم تكن قريباً من مدينة في قائمة التطبيق، يُرسل موقعك مقرّباً إلى نحو كيلومترين إلى خدمة العناوين في جوالك (عادةً من Google) لمعرفة اسم المدينة فقط.</li>
     </ul>
     <p>لا نخزّن موقعك ولا نشاركه. يمكنك استخدام التطبيق كاملاً بدون إذن الموقع باختيار مدينتك يدوياً.</p>
     <h2>بث الحرمين المباشر</h2>
     <p>قسم «الحرمين مباشر» يعرض البث المباشر لقناتي القرآن الكريم والسنة النبوية الرسميتين عبر مشغّل يوتيوب المضمّن، في وضع الخصوصية المحسّنة (youtube-nocookie.com). لا يُحمَّل المشغّل إلا عند فتحك لشاشة البث، وعندها يتصل جوالك بخدمات يوتيوب (Google) التي قد تجمع بيانات المشاهدة والجهاز وموقعاً تقريبياً وفق <a href="https://policies.google.com/privacy">سياسة خصوصية Google</a>. لا يرسل التطبيق ليوتيوب أي بيانات عنك، ولا يحفظ ملفات تعريف الارتباط بين الزيارات، ولا يحمّل البث أو يسجّله. يستخدم هذا القسم خدمات YouTube API، وباستخدامه توافق على <a href="https://www.youtube.com/t/terms">شروط خدمة YouTube</a>.</p>
     <h2>مكتبات Google</h2>
-    <p>قراءة رمز QR وقراءة جدول المسجد من صورة تتمان داخل جوالك بأداة Google ML Kit ولا تُرسل الصورة، والخريطة تعرضها مكتبة خرائط Google. قد ترسل هاتان المكتبتان إلى Google بيانات تشخيص مجهولة عن أدائهما.</p>
+    <p>قراءة رمز QR تتم داخل جوالك بمكتبة ZXing مفتوحة المصدر. وقراءة جدول المسجد من صورة تتم داخل جوالك بأداة Google ML Kit ولا تُرسل الصورة؛ لكن هذه الأداة ترسل إلى Google بيانات تشخيص عن أدائها: نوع الجهاز ونظامه، واسم التطبيق وإصداره، ومعرّفاً خاصاً بهذا التثبيت لا يعرّف بك، ومقاييس الأداء.</p>
     <h2>التحديثات</h2>
     <p>يسأل التطبيق متجر Google Play إن كانت هناك نسخة أحدث، ليعرض «تحديث جديد». هذا يتم عبر خدمة Play في جوالك ولا يصلنا منه شيء.</p>
     <h2>الإشعارات والمنبّهات</h2>
@@ -71,16 +71,16 @@
     <p>If you allow location access while using the app (we never ask for background location), it is used on your phone to calculate prayer times, the Qibla direction and the night sky. It leaves your phone only in these cases:</p>
     <ul>
       <li>Weather: your location, rounded to about one kilometre, to Open-Meteo.</li>
-      <li>Nearby mosques and halal restaurants: the search location, rounded to about 100 metres, to OpenStreetMap community servers, only when you open these sections.</li>
+      <li>Nearby mosques and halal restaurants: the search location, rounded to about 100 metres, to public Overpass servers for OpenStreetMap data (run by FOSSGIS in Germany, VK at maps.mail.ru, and private.coffee; the next is tried if one is down), only when you open these sections.</li>
       <li>Worshippers' info about mosques: the same approximate location, to the app's public iCloud database (CloudKit), which the Android app only reads and never writes to.</li>
-      <li>Maps: map imagery is loaded from Google Maps, so Google sees the area the map shows. If you ask for directions to a mosque, your maps app opens with the mosque's location only.</li>
+      <li>Maps: the map is drawn by the open-source MapLibre library and its imagery is loaded from OpenFreeMap's servers, with no account or identifier, so those servers see the area the map shows. If you ask for directions to a mosque, your maps app opens with the mosque's location only; if no mosques are found and you tap “Open Maps”, your maps app (or Google Maps search in the browser) opens at the search location.</li>
       <li>Your city's name: if you are not near a city in the app's list, your location, rounded to about two kilometres, is sent to your phone's address service (usually Google) only to get the city's name.</li>
     </ul>
     <p>We never store or share your location. The whole app works without location access by choosing your city manually.</p>
     <h2>Haramain Live</h2>
     <p>The “Haramain Live” section shows the live broadcast of the official Saudi Quran and Sunnah channels through YouTube's embedded player in privacy-enhanced mode (youtube-nocookie.com). The player loads only when you open a broadcast screen; your phone then connects to YouTube (Google), which may collect viewing and device data and an approximate location under <a href="https://policies.google.com/privacy">Google's privacy policy</a>. The app sends YouTube no data about you, keeps no cookies between visits, and never downloads or records the broadcast. This section uses YouTube API Services; by using it you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</p>
     <h2>Google libraries</h2>
-    <p>Scanning QR codes and reading a mosque timetable from a photo are done on your phone with Google ML Kit, and the photo is never sent; the map is drawn by the Google Maps library. These two libraries may send Google anonymous diagnostics about how they perform.</p>
+    <p>QR codes are read on your phone with the open-source ZXing library. A mosque timetable is read from a photo on your phone with Google ML Kit, and the photo is never sent; this library does send Google diagnostics about how it performs: the device model and OS version, the app's name and version, a per-installation identifier that does not identify you, and performance metrics.</p>
     <h2>Updates</h2>
     <p>The app asks Google Play whether a newer version is available, to show “New update”. This goes through the Play service on your phone and tells us nothing.</p>
     <h2>Notifications and alarms</h2>
