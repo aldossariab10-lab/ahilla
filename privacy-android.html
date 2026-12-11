@@ -21,7 +21,7 @@
   <section class="card">
     <span class="badge">أَهِلّة</span>
     <h1>سياسة الخصوصية (تطبيق أندرويد)</h1>
-    <p>آخر تحديث: ٤ ديسمبر ٢٠٢٦</p>
+    <p>آخر تحديث: ١١ ديسمبر ٢٠٢٦</p>
     <h2>لا نجمع بياناتك الشخصية</h2>
     <p>تطبيق «أَهِلّة» لا يجمع أي معلومات شخصية ولا يرسلها لنا، ولا يحتوي على إعلانات أو أدوات تتبّع أو تحليلات، ولا يتطلب إنشاء حساب. ما عندنا خادم: سجلاتك وإعداداتك في جوالك. وبعض الأقسام تحتاج خدمة خارجية لتعمل، وهذي القائمة كاملة بما يخرج من جوالك ولمن.</p>
     <h2>الموقع الجغرافي</h2>
@@ -31,6 +31,8 @@
       <li>المساجد والمطاعم الحلال القريبة: موقع البحث مقرّباً إلى نحو ١٠٠ متر، إلى خوادم Overpass العامة لبيانات OpenStreetMap (يشغّلها FOSSGIS في ألمانيا، وVK على maps.mail.ru، وprivate.coffee؛ يُجرَّب الثاني إذا تعطّل الأول)، عند فتحك لهذه الأقسام فقط.</li>
       <li>معلومات المصلين عن المساجد: الموقع التقريبي نفسه، إلى قاعدة iCloud العامة التابعة للتطبيق (CloudKit)، للقراءة منها فقط — نسخة أندرويد لا تكتب فيها شيئاً.</li>
       <li>الخرائط: الخريطة ترسمها مكتبة MapLibre المفتوحة، وصورها تُحمَّل من خوادم OpenFreeMap بلا حساب ولا معرّف، فتعرف هذه الخوادم المنطقة التي تعرضها الخريطة. وإذا طلبت الاتجاهات إلى مسجد يُفتح تطبيق الخرائط بموقع المسجد فقط، وإذا لم نجد مساجد قريبة وضغطت «فتح الخرائط» يُفتح تطبيق الخرائط (أو بحث خرائط Google في المتصفح) بموقع البحث.</li>
+      <li>«صلوات على الطريق»: موقعك ووجهتك إلى خادم OSRM العام (router.project-osrm.org) لحساب الطريق، ثم مواقع التوقف على الطريق إلى خوادم Overpass نفسها للبحث عن مساجد، عند طلبك فقط.</li>
+      <li>تلاوة القرآن: عند ضغطك «استمع» يتصل جوالك بموقع mp3quran.net ليجلب السورة التي اخترتها وتوقيت آياتها فقط. والتفسير الميسّر محفوظ داخل التطبيق.</li>
       <li>اسم مدينتك: إذا لم تكن قريباً من مدينة في قائمة التطبيق، يُرسل موقعك مقرّباً إلى نحو كيلومترين إلى خدمة العناوين في جوالك (عادةً من Google) لمعرفة اسم المدينة فقط.</li>
     </ul>
     <p>لا نخزّن موقعك ولا نشاركه. يمكنك استخدام التطبيق كاملاً بدون إذن الموقع باختيار مدينتك يدوياً.</p>
@@ -45,9 +47,12 @@
     <h2>ما يبقى في جوالك ولا يُرسل</h2>
     <ul>
       <li>الكاميرا: في «القبلة بالكاميرا» ورمز الإقامة وصورة جدول المسجد تُعرض الصورة أو تُقرأ داخل الجوال فقط، ولا تُسجَّل ولا تُرسل.</li>
-      <li>الميكروفون: يُستخدم فقط عندما تسجّل صوتاً لمنبّه السحور، أو عندما تطلب معرفة الآية التي تُتلى. التعرّف على الكلمات يتم داخل الجوال، ولا يُرسل الصوت ولا النص ولا يُحفظ.</li>
+      <li>الميكروفون: يُستخدم فقط عندما تسجّل صوتاً لمنبّه السحور، أو عندما تطلب معرفة الآية التي تُتلى، أو عندما تسمّع حفظك. التعرّف على الكلمات يتم داخل الجوال، ولا يُرسل الصوت ولا النص ولا يُحفظ.</li>
       <li>الخطوات: عدد خطواتك من حساس الجوال (بإذنك) في «الرياضة» و«خطواتك للمسجد»، ومعها نشاطك ووزنك إن أدخلته.</li>
       <li>«حلقة بدون نت»: عدّاد التسبيح تتبادله الجوالات القريبة مباشرة عبر Bluetooth وWi-Fi (Nearby) بإذنك، بدون إنترنت ولا خادم.</li>
+      <li>«دلّني على رفيقي»: مكانك يُرسل مباشرة إلى جوال رفيقك فقط عبر Bluetooth وWi-Fi (Nearby)، بعد أن تتأكدا من الرقم نفسه على الجوالين، ولا يمر بأي خادم.</li>
+      <li>«اسكت جوالك في المسجد»: إذا منحته إذن «عدم الإزعاج» يشغّله التطبيق وقت الصلاة ويرجعه كما كان بعدها، ولا يقرأ إشعاراتك.</li>
+      <li>«دفتر دعواتي»: مشفّر داخل جوالك ولا يُرسل.</li>
       <li>لوحة مفاتيح أهلّة: لا تحفظ شيئاً مما تكتبه ولا ترسله، ولا تتصل بالإنترنت. وملصقات أهلّة صور تشاركها أنت.</li>
       <li>قفل الأقسام الخاصة: يستخدم بصمة الإصبع أو قفل الشاشة عبر نظام أندرويد، ولا يصل التطبيق إلى بياناتك الحيوية. وملف «أدواتي الشخصية» مشفّر بمفتاح لا يغادر جوالك.</li>
       <li>سجلاتك (الصلاة والصيام والقضاء والدورة والأكل والصدقات والملاحظات والختمة) وإعداداتك، وتُحذف بحذف التطبيق.</li>
@@ -64,7 +69,7 @@
   <section class="card en" lang="en">
     <span class="badge">Ahillh</span>
     <h1>Privacy Policy (Android app)</h1>
-    <p>Last updated: December 4, 2026</p>
+    <p>Last updated: December 11, 2026</p>
     <h2>We collect no personal data</h2>
     <p>Ahillh does not collect personal information or send it to us. There are no ads, no trackers, no analytics and no accounts. We have no server: your records and settings live on your phone. A few sections need an outside service to work, and this is the complete list of what leaves your phone, and to whom.</p>
     <h2>Location</h2>
@@ -74,6 +79,8 @@
       <li>Nearby mosques and halal restaurants: the search location, rounded to about 100 metres, to public Overpass servers for OpenStreetMap data (run by FOSSGIS in Germany, VK at maps.mail.ru, and private.coffee; the next is tried if one is down), only when you open these sections.</li>
       <li>Worshippers' info about mosques: the same approximate location, to the app's public iCloud database (CloudKit), which the Android app only reads and never writes to.</li>
       <li>Maps: the map is drawn by the open-source MapLibre library and its imagery is loaded from OpenFreeMap's servers, with no account or identifier, so those servers see the area the map shows. If you ask for directions to a mosque, your maps app opens with the mosque's location only; if no mosques are found and you tap “Open Maps”, your maps app (or Google Maps search in the browser) opens at the search location.</li>
+      <li>“Prayers on the road”: your location and destination to the public OSRM server (router.project-osrm.org) to plan the route, then the stops along it to the same Overpass servers to find mosques — only when you ask.</li>
+      <li>Quran recitation: when you tap “Listen”, your phone connects to mp3quran.net to fetch only the surah you chose and its verse timings. The tafsir is stored in the app.</li>
       <li>Your city's name: if you are not near a city in the app's list, your location, rounded to about two kilometres, is sent to your phone's address service (usually Google) only to get the city's name.</li>
     </ul>
     <p>We never store or share your location. The whole app works without location access by choosing your city manually.</p>
@@ -88,9 +95,12 @@
     <h2>What stays on your phone</h2>
     <ul>
       <li>Camera: in Qibla Camera, the iqama code and the timetable photo, the picture is shown or read on the phone only; nothing is recorded or sent.</li>
-      <li>Microphone: used only when you record a voice for the suhoor alarm, or ask which ayah is being recited. Words are recognised on the phone; neither the audio nor the text is sent or kept.</li>
+      <li>Microphone: used only when you record a voice for the suhoor alarm, ask which ayah is being recited, or recite from memory to check it. Words are recognised on the phone; neither the audio nor the text is sent or kept.</li>
       <li>Steps: your step count from the phone's sensor (with your permission) in Sport and Steps to the Mosque, along with any activity and weight you enter.</li>
       <li>Offline Circle: the tasbih count that nearby phones share directly over Bluetooth and Wi-Fi (Nearby), with your permission, with no internet and no server.</li>
+      <li>“Find my companion”: your location goes directly to your companion’s phone only, over Bluetooth and Wi-Fi (Nearby), after you both confirm the same number, and never through a server.</li>
+      <li>“Silence your phone in the mosque”: if you grant Do Not Disturb access, the app turns it on at prayer time and restores it afterwards; it never reads your notifications.</li>
+      <li>“My Du’a Journal”: encrypted on your phone and never sent.</li>
       <li>The Ahillh keyboard keeps nothing you type, sends nothing and never goes online. Ahillh stickers are images you share yourself.</li>
       <li>Section lock: uses your fingerprint or screen lock through Android; the app never sees biometric data. The “My Personal Tools” file is encrypted with a key that never leaves your phone.</li>
       <li>Your records (prayers, fasts, make-ups, cycle, food, charity, notes, khatma) and settings, which are deleted with the app.</li>
